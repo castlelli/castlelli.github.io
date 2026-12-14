@@ -19,6 +19,12 @@ export const en = {
       { label: 'LinkedIn', href: 'https://www.linkedin.com/in/viniciuscastelli' },
       { label: 'GitHub', href: 'https://github.com/castlelli' },
     ], join: ' and ', after: '.' },
+    { before: 'My physics work is at ', links: [
+      { label: 'castlelli.github.io/physics', href: '/physics/' },
+    ], join: '', after: '.' },
+    { before: 'My electronics work is at ', links: [
+      { label: 'castlelli.github.io/electronics', href: '/electronics/' },
+    ], join: '', after: '.' },
     { before: 'My writing is at ', links: [
       { label: 'castellibr.substack.com', href: 'https://castellibr.substack.com' },
     ], join: '', after: '.' },
