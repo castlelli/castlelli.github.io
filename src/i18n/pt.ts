@@ -20,6 +20,12 @@ export const pt: Dict = {
       { label: 'LinkedIn', href: 'https://www.linkedin.com/in/viniciuscastelli' },
       { label: 'GitHub', href: 'https://github.com/castlelli' },
     ], join: ' e no ', after: '.' },
+    { before: 'Meu trabalho de física está em ', links: [
+      { label: 'castlelli.github.io/physics', href: '/physics/' },
+    ], join: '', after: '.' },
+    { before: 'Meu trabalho de eletrônica está em ', links: [
+      { label: 'castlelli.github.io/electronics', href: '/electronics/' },
+    ], join: '', after: '.' },
     { before: 'Meus textos estão em ', links: [
       { label: 'castellibr.substack.com', href: 'https://castellibr.substack.com' },
     ], join: '', after: '.' },
